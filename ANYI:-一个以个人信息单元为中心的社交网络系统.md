@@ -201,5 +201,6 @@
 
        			                  2018年7月14日
 
-    德辉(dehui_jp@yahoo.co.jp)  
-    传尚（songjlx@gmail.com）
+#### 作者:
+德辉(dehui_jp@yahoo.co.jp)<br>  
+传尚（songjlx@gmail.com）<br>
