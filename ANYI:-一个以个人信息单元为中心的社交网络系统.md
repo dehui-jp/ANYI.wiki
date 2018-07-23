@@ -200,8 +200,10 @@
 
   ANYI网络系统希望以一个明确信息所有、以人为主体的网络为基础，和大家一起建立起合理的规则体系，共同营造美好未来。
 
-       			                                                  2018年7月14日
 
+作者：  
+  德辉(dehui_jp@yahoo.co.jp)  
+  传尚（songjlx@gmail.com）
+  
 
-德辉(dehui_jp@yahoo.co.jp)  
-传尚（songjlx@gmail.com）
+2018年7月14日
