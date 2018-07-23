@@ -1,5 +1,6 @@
-[汉语版](https://github.com/dehui-jp/ANYI/wiki/ANYI:-%E4%B8%80%E4%B8%AA%E4%BB%A5%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%8D%95%E5%85%83%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F)
+概要：　　　　[汉语版](https://github.com/dehui-jp/ANYI/wiki/ANYI:-%E4%B8%80%E4%B8%AA%E4%BB%A5%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%8D%95%E5%85%83%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F)
 
-[English](https://github.com/dehui-jp/ANYI/wiki/ANYI:-A-decentralized-social-network-system-constituted-by-personal-information-units)
+概要：　　　　日本語(作成中)
 
-日本語：作成中
+Introduce:　　 [English](https://github.com/dehui-jp/ANYI/wiki/ANYI:-A-decentralized-social-network-system-constituted-by-personal-information-units)
+
