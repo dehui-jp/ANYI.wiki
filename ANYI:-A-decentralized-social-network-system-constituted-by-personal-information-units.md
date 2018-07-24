@@ -1,20 +1,20 @@
 
 # Summary
->ANYI network system is a decentralized social network composed of information units managed by individuals.The information unit representing the individual and the connection among the units constitute the entire network.
+> ANYI network system is a decentralized social network composed by personal data units which managed by users themselves. The data unit represents the individual in ANYI network, the units and the connection among the units constitute the entire network.
 
-**General principle**: like physical objects, The owner should have full authority of the personal information, such as personal basic information, social relationships, and other data.  
+**General principle**: like physical objects, The owner should have full authority of the personal information, such as personal basic information, social relationships, and other data.    
 
-**Aim**: To create a trustworthy, benign social environment by improving information interaction and management between individuals and society.
+**Goal**: Improve the social network both online and offline by rebuilding the relationships among the individuals, based on personal information units.
 
 **Features**:
->- Users manage their personal information themselves and contact with others directly without a center server.
->- Use asymmetric encryption technology to ensure the security of data storage and network transmission.
->- Based on personal information units, achieve efficient and reasonable data interaction modes.
->- Realize the interaction of reputation,  so as to purify fake news, and promote the healthy development of social environment.
->- Realize the rational circulation of resource information and combine credibility to maximize the benefits of social resources.  
+>- Individuals manage their personal information by themselves and contact with others directly without any centered server.
+>- Ensure the security of data storage and transmission by way of using the asymmetric encryption technology.
+>- Achieve efficient and reasonable info resource interaction based on personal information units. 
+>- Realize the circulation of reputation, help to spot fake news, amplify the effectation of reputation in the real world.
+>- Realize the circulation of information resource in the social network , to maximize the benefits of social resources. 
 
 # 1. Current social troubles
-Thanks to the rapid development of the Internet and various technologies, we enjoy the excellent convenience online and offline. But the rapid development has also brought new troubles, and we also have some existing issues that need to be improved:
+Benefit by the rapid development of the Internet and various technologies, we are enjoying the excellent convenience whether online or offline. But there still are many outdated processes and new problems which came with the reapid development.
 
 >- User information security incidents occur frequently on various network platforms, It has already become a worldwide problem. Many people don't feel comfortable putting important information on social software,  and “Delete XX” movement also got many support. So the current social softwares only stay at the entertainment level, and it is difficult to assist people's social life better without getting enough trust.
 >- A large amount of fake information and fuzzy information on the Internet seriously affect people's effective use of information; the spread of bad information also seriously threatens the growth of young people and affects the social atmosphere.
