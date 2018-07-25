@@ -1,3 +1,6 @@
+  
+not finished.
+======
 
 # Summary
 > ANYI network system is a decentralized social network composed by personal data units which managed by users themselves. The data unit represents the individual in ANYI network, the units and the connection among the units constitute the entire network.
@@ -14,15 +17,22 @@
 >- Realize the circulation of information resource in the social network , to maximize the benefits of social resources. 
 
 # 1. Current social troubles
-Benefit by the rapid development of the Internet and various technologies, we are enjoying the excellent convenience whether online or offline. But there still are many outdated processes and new problems which came with the reapid development.
+Benefit by the rapid development of the Internet and various technologies, we are enjoying the excellent convenience whether online or offline. But there still are many outdated processes and new problems which came with the reapid development.  
 
->- User information security incidents occur frequently on various network platforms, It has already become a worldwide problem. Many people don't feel comfortable putting important information on social software,  and “Delete XX” movement also got many support. So the current social softwares only stay at the entertainment level, and it is difficult to assist people's social life better without getting enough trust.
->- A large amount of fake information and fuzzy information on the Internet seriously affect people's effective use of information; the spread of bad information also seriously threatens the growth of young people and affects the social atmosphere.
->- People rely on their own knowledge to identify information. The limitation of individuals’ judgment ability gives the fake news much space. and worse than offline, the fake news on the internet has a wider range of influence and a longer life cycle.
->- The social environment is an important channel for people to get information on daily lives. However, the information in the current social network is still in the original disordered state, and the way people obtain information has great contingency. People cannot generally and timely utilize the resource information in their social environment.
->- Crisis of Confidence. The Internet makes people's social scope wider, but there is no corresponding credibility support system. People cannot know the credibility of a new friend and bear the risks of both being cheated and losing opportunities.
->- When individuals contact with institutions (such as banks, post offices, governments, commercial organizations, etc.), it is a common practice to use personal sensitive information such as name, address, telephone number, and email address as keyword of the relationships. The subdivision of the life field makes the personal sensitive information widely distributed, which increases the risk of leakage of personal sensitive information. The organization also has to pay corresponding management costs and risks, and it is difficult for individuals to manage intensively.
->- Nowadays, It is normal to submit personal information by filling in the application forms online or offline. Everyone suffers the process of filling out the forms and waiting in long lines for the clerks to check.It will be worse when some mistake happens.This inefficient way is wasting so much time again and again.
+>- Personal information leakages occur frequently on various network platforms, It has already become a worldwide problem. Most people don't feel comfortable putting important information on social software,  and “Delete XX” movement also got mass support. The current social softwares only stay at the entertainment level, and it is difficult  for the social softwares to assist people's social life better without getting enough trust.  
+>
+>- Large amount of fake news and vague information on the Internet are seriously troubling us; and the bad information spread so fast that we can not protect ignorant people such as children from them.  
+>
+>- People identify information by relying on their own knowledge. The limitation of individuals’ judgment ability gives the fake news much space. and worse than offline, the fake news on the internet influences more widly and has a endless life cycle.  
+>
+>- The social environment is an important way for people to get information in daily lives. However, the information in the current social network is still in the original disordered state, and the way people obtain information has great contingency. People cannot generally and timely utilize the resource information in their social environment.  
+>
+>- Crisis of Confidence. The Internet makes people's social scope wider, but there is no corresponding credibility support system. People cannot know the credibility of a new friend and bear the risks of both being cheated and losing opportunities.  
+>
+>- When individuals contact with institutions (such as banks, post offices, governments, commercial organizations, etc.), it is a common practice to use personal sensitive information such as name, address, telephone number, and email address as keyword of the relationships. The subdivision of the life field makes the personal sensitive information widely distributed, which increases the risk of leakage of personal sensitive information. The organization also has to pay corresponding management costs and risks, and it is difficult for individuals to manage intensively.  
+>
+>- Nowadays, It is normal to submit personal information by filling in the application forms online or offline. Everyone suffers the process of filling out the forms and waiting in long lines for the clerks to check.It will be worse when some mistake happens.This inefficient way is wasting so much time again and again.  
+>
 >- Currently, all the customers’ data is stored and managed by the centralized model. individuals exist as “fragments” around various organizations. which makes personal social data is heavily dependent on the rules or lifecycle of commercial companies/software. Personal autonomy is rarely noticed in the current information world.
 
 To solve these above, we propose this ANY network system as a solution.
