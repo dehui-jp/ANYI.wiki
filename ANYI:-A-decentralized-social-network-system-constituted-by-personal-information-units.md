@@ -29,11 +29,11 @@ Benefit by the rapid development of the Internet and various technologies, we ar
 >
 >- Crisis of Confidence. The Internet makes people's social scope wider, but there is no corresponding credibility support system. People cannot know the credibility of a new friend and bear the risks of both being cheated and losing opportunities.  
 >
->- When individuals contact with institutions (such as banks, post offices, governments, commercial organizations, etc.), it is a common practice to use personal sensitive information such as name, address, telephone number, and email address as keyword of the relationships. The subdivision of the life field makes the personal sensitive information widely distributed, which increases the risk of leakage of personal sensitive information. The organization also has to pay corresponding management costs and risks, and it is difficult for individuals to manage intensively.  
+>- It is common to use personal sensitive information (such as name,address, phone number, email…) as keyword to build the the relationships with different institutions in our lives. Our sensitive information are spreading widely by the diversification in today’s life. Correspondingly, the risk of personal information leakage is high. Further more, the institutions have to cost on keeping these data safely and people can not manage the relationships themselves easily.  
 >
->- Nowadays, It is normal to submit personal information by filling in the application forms online or offline. Everyone suffers the process of filling out the forms and waiting in long lines for the clerks to check.It will be worse when some mistake happens.This inefficient way is wasting so much time again and again.  
+>- Nowadays, It is normal to submit personal information by filling in the application forms online or offline. Everyone suffers the process of filling in the forms and waiting in long lines for the clerks to check. It will be worse when some mistake happens.This inefficient way is wasting so much time again and again.  
 >
->- Currently, all the customers’ data is stored and managed by the centralized model. individuals exist as “fragments” around various organizations. which makes personal social data is heavily dependent on the rules or lifecycle of commercial companies/software. Personal autonomy is rarely noticed in the current information world.
+>- Currently, the customers’ data is stored and managed centralized in most of the business models. individuals exist around various platforms as “fragments” . which makes personal social information is heavily dependent on the rules and life cycle of commercial platforms. Personal autonomy in current information age is rarely noticed.
 
 To solve these above, we propose this ANY network system as a solution.
 # 2. Introduction
