@@ -38,23 +38,29 @@ Benefit by the rapid development of the Internet and various technologies, we ar
 To solve these above, we propose this ANY network system as a solution.
 # 2. Introduction
 Personal information unit is the basic element of ANYI network system. (hereinafter collectively referred to as 'node') The nodes are interconnected by peer-to-peer network technology (P2P) to form ANYI social network.
->The node is composed by two parts: data and software (processing of data). To ensure data security, the software part should be subdivided into two layers: intermediate layer and application layer.
->The asymmetric cryptography technology is used to ensure the security of data storage and transmission, and the public key is used as the unique ID for the node in ANYI network.
->The peer-to-peer network technology is used to realize direct communication among nodes by unified interaction rules, center server is no more needed.
+>The node is composed by two parts: data and software (processing of data). To ensure data security, the software part should be subdivided into two layers: intermediate layer and application layer.  
+>
+>The asymmetric cryptography technology is used to ensure the security of data storage and transmission, and the public key is used as the unique ID for the node in ANYI network.  
+>
+>The peer-to-peer network technology is used to realize direct communication among nodes by unified interaction rules, center server is no more needed.  
+>
 >Individuals manage their own personal information autonomously, and ANYI community customizes and maintains the interaction rules. The software that obeys the rules can be freely provided by any software vendor. no one can access or use any data without node owner’s permission.
 ## 2.1 Data
-Personal data is only controlled by the node owner.
+Personal data is only controlled by the node owner.  
 Data is independent of the application and users can freely choose applicaions to manage the data.
 
 >The data is divided into personal information (personal basic information,  resource information, social information, access control, etc.) and ANYI network system setting information. Personal information is stored encrypted, the items is stored in a key-value form and the item-keys are uniformed defined. The owner can store any information on the node, include the information got from ANYI network.  
+>
 >ANYI node uses asymmetric crytography technology to manage data. The most important thing is we use the public key as infividual's ID in ANYI network. the ID will be used when build a new relationship, send/receive messages with other nodes, and manage the access control. Moreover, multiple IDs can be derived by from the origanal ID, to satisy the anonymity requirements fo certain scenarios.
     
 ## 2.2 Intermediate layer
-The intermediate layer is responsible for data processing, network interface and application software layer interfaces.
+The intermediate layer is responsible for data processing, network interface and application software layer interfaces.  
+
 In the aspect of data, the intermediate layer realizes encryption/decryption of data and accesses data by using item-keys; in the aspect of interaction with the network, the common interaction interface of ANYI network should be realized; in the user interface aspect, the intermediate layer encapsulates data and keys to provide basic functional interfaces to the application layer.  
     
 ## 2.3 Application Layer
-The application layer uses the interface provided by the intermediate layer to perform data processing and network interaction, and provides a user-friendly operation interface.
+The application layer uses the interface provided by the intermediate layer to perform data processing and network interaction, and provides a user-friendly operation interface.  
+
 To ensure security, the application layer does not directly process data and keys, nor does it directly interact with the network.
 ## 2.4 Basic rules of personal nodes
 ANYI network system runs on a peer-to-peer network protocol and adheres to the following rules to ensure network communication:
