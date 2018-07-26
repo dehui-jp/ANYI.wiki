@@ -37,34 +37,34 @@ Benefit by the rapid development of the Internet and various technologies, we ar
 
 To solve these above, we propose this ANY network system as a solution.
 # 2. Introduction
-The personal information unit is the basic unit of ANYI network system. (We refer this basic unit as  node later.) The nodes are interconnected by peer-to-peer network technology (Peer To Peer) to form ANYI social network.
-
->The node is composed by two parts: data and software (processing of data). To ensure data security, the software part should be subdivided into intermediate software layer and application software layer.
->The asymmetric encryption technology is used to ensure the security of data storage and transmission, and the public key can be used as the ID of these explicit representative node in ANYI network.
->The peer-to-peer network technology is used to realize information interaction between nodes through unified interaction rules, thereby it can go without any center servers.
->Individual manages personal information autonomously, and ANYI community customizes and maintains the interaction rules. The software component obeys the rules can be freely provided by any software vendor. The software portion must not use the user information and keys without node owner’s permit.
+Personal information unit is the basic element of ANYI network system. (hereinafter collectively referred to as 'node') The nodes are interconnected by peer-to-peer network technology (P2P) to form ANYI social network.
+>The node is composed by two parts: data and software (processing of data). To ensure data security, the software part should be subdivided into two layers: intermediate layer and application layer.
+>The asymmetric cryptography technology is used to ensure the security of data storage and transmission, and the public key is used as the unique ID for the node in ANYI network.
+>The peer-to-peer network technology is used to realize direct communication among nodes by unified interaction rules, center server is no more needed.
+>Individuals manage their own personal information autonomously, and ANYI community customizes and maintains the interaction rules. The software that obeys the rules can be freely provided by any software vendor. no one can access or use any data without node owner’s permission.
 ## 2.1 Data
-The storage and access of data is managed only by the node owner.
-Data is independent of the application and users are free to choose application to manage the data.
+Personal data is only controlled by the node owner.
+Data is independent of the application and users can freely choose applicaions to manage the data.
 
->The data is divided into personal information (personal basic information, resource information, social information, access control, etc.) and ANYI network system setting information. Personal information is stored in encrypted form, and the data is stored in a key-value manner and defined by a unified key to ensure the independence of the node from the software application. The owner can also store any information obtained from ANYI network on the self-node. ANYI node uniformly uses asymmetric encryption to manage data, and uses the public key as the ID that uniquely identifies the individual, and the ID is used in common interaction rules such as relationship establishment, message interaction/encryption, and access control. Moreover, multiple IDs can be derived from the public key, to satisfy the anonymity requirements of certain scenarios.  
+>The data is divided into personal information (personal basic information,  resource information, social information, access control, etc.) and ANYI network system setting information. Personal information is stored encrypted, the items is stored in a key-value form and the item-keys are uniformed defined. The owner can store any information on the node, include the information got from ANYI network.  
+>ANYI node uses asymmetric crytography technology to manage data. The most important thing is we use the public key as infividual's ID in ANYI network. the ID will be used when build a new relationship, send/receive messages with other nodes, and manage the access control. Moreover, multiple IDs can be derived by from the origanal ID, to satisy the anonymity requirements fo certain scenarios.
     
-## 2.2 Intermediate software layer
-The middle layer is responsible for data processing, network interface and application software layer interfaces.
-    In the data aspect, the intermediate software layer realizes encryption/decryption of data and accesses data by using the key; in the aspect of interaction with the network, the common interaction interface of ANYI network should be realized; in the user operation interface Encapsulate data and keys to provide basic functional interfaces to the application layer.  
+## 2.2 Intermediate layer
+The intermediate layer is responsible for data processing, network interface and application software layer interfaces.
+In the aspect of data, the intermediate layer realizes encryption/decryption of data and accesses data by using item-keys; in the aspect of interaction with the network, the common interaction interface of ANYI network should be realized; in the user interface aspect, the intermediate layer encapsulates data and keys to provide basic functional interfaces to the application layer.  
     
-## 2.3 Application Layer Software
-The application software layer uses the interface provided by the intermediate software layer to perform data processing and network interaction, and provides a user-friendly operation interface.
-To ensure information security, the application layer does not directly process data and keys, nor does it directly interact with the network.
+## 2.3 Application Layer
+The application layer uses the interface provided by the intermediate layer to perform data processing and network interaction, and provides a user-friendly operation interface.
+To ensure security, the application layer does not directly process data and keys, nor does it directly interact with the network.
 ## 2.4 Basic rules of personal nodes
 ANYI network system runs on a peer-to-peer network protocol and adheres to the following rules to ensure network communication:
->- When the node logs in to the network, it broadcast the IP information of the self-node to the network and refreshes the IP table which contains the IP info of the nodes related to this node.
->- The target node IP is used to send message.
+>- When a node logins to the network,if IP is changed, it broadcasts the new IP to the network and refreshes the IP info of nodes are relating to this node.
+>-  The IPs will be used when communicate with other nodes.
 >- If there is no IP of the target node, or the IP is invalid, the message will be sent by broadcast, and when a valid response is received, the IP table is updated.
->- When the node receives the connection request, the IP table will be maintained if necessary.
+>- The IP table will be maintained if necessary when the node receives request or response.
 
 Information exchange rules between personal nodes:
->- Can send message proactively and have fault-tolerant processing when communication fails.
+>- Can send message or request proactively and have fault-tolerant processing when communication fails.
 >- Receives message.
 >- Synchronizes the updates in the network automatically.
 >- Responds query requests: Checks the permission and returns the result automatically.  
