@@ -127,39 +127,39 @@ ANYI node supports flexible authority management which bases on the public key(I
   
 ## 3.2 Individual-centric new application scenarios
 ### 3.2.1 One-click information submission
-Submitting personal information through paper or electronic forms is a common interaction between individuals and organizations. This is common, necessary but cumbersome, and it is easy to become a bottleneck in busy places such as airports. It will be frustrating if you make some hand mistakes. 
+Submitting personal information by means of paper or electronic forms is very common between individuals and organizations. This is necessary but cumbersome, and it is easy to become a bottleneck in busy places such as airports. It will be frustrating if hand mistakes happen. 
 
-ANYI network system can change this inefficient, error-prone, outdated approach:
->- The organization prepares the request which is available for ANYI  interface. The request contains the specific request content and associated information.
->- The user read the request with the node application, the application extracts the information in the node and generates the response content to be confirmed.
->- After node owner confirms the content and then authorizes the submission on the node application, the organization will obtain the user information immediately.
+ANYI network system can change this interaction. An Individual just needs to click a button to finish the submission:  
+>-  The organization prepares the request for ANYI  interface. The request contains the specific request items and associated information.
+>- The Individual scan the request with the node app, the app extracts the information in the node and generates the response content for the owner to confirm.
+>- The Individual confirms the content and clicks the confirm button to approve the submission,then the response content will be transferred to the organization immediately.
 
 Advantages:
->- Efficient (fast, accurate): people can do the submission without filling out their basic info by hand again and again,and do not need to wait for this interaction.
->- The action records on the personal node, so that the individual begins to master his own information interaction history.
->- The organization also saves costs accordingly.
+>- Efficient (fast, accurate): people can do the submission without filling out their basic info by hand again and again,no worry about hand mistakes, and do not need to wait long in line for the clerks to check the papers.
+>- The interaction records will retain on the personal node, so that the individual starts to be able to master personal interaction history.
+>- Organizations also can save costs accordingly.
 
-Standardization: Users have the right to know the reasons why  the organization collect these data and how these data will be used; There also should be rules to regulate if the data is properly collected and used.
+Standardization: Users have the right to know why these data is collected and how these data will be used; There also should be regulations to make sure the data is properly collected and used.
 
-### 3.2.2 Reducing the use of sensitive information & de-entity membership cards
-Once one person has a node It means he has at least one ID that uniquely identifies himself. The Id can be used to establish relationships with organizations in daily life, sensitive information such as name, address, phone number, mail, etc. is not necessary any more in such situations. Reduce the  chances for the disclosure of sensitive personal information. Correspondingly, the organization side can also save cost on protecting the sensitive information collected.
-And by using the node ID, the organization no longer needs to issue an entity card to the individual to build the relationship of the member.
-It not only eliminates the cumbersome card management for individuals, but also saves the costs associated with card issuance on the institutional side.
+### 3.2.2 Reducing the usage of sensitive information & de-entity membership cards
+Once one person has a node It means he has at least one ID that uniquely identifies himself. The Id can be used to establish relationships with organizations in daily life. 
+Sensitive information such as name, address, phone number, mail, etc. is not necessary any more in such cases. It will become safer because the frequency of sensitive information usage will be significantly reduced. Correspondingly, the organizations side can also save cost on keep the sensitive information.  
 
-When personal sensitive information is really required besides the case above, the submission should be done in the way of 3.2.1.
+On the other hand, the ID can take place of the entity member cards or point cards.
+It not only eliminates the cumbersome card management for individuals, but also saves the costs around card issuance.  
 
 ### 3.2.3 Individual-centered use of basic information
-Ours basic data often changes. At present, our data is scattered in various organizations. When basic data changes, we need to spend considerable time and energy to synchronize the changing data. Or because the abandonment/forgetting of data synchronization with some organizations, we will be affected correspondingly, and the organizations also suffer the loss caused by the outdated data.
+At the moment, our basic information is scattered in various organizations such as banks, insurance companies,government departments.  When the basic information changes,  we have to inform the organizations of the change one by one. and because we can not list up all the concerning organizations easily, It is possible that we forget some less important organizations such as shops. so we will be affected correspondingly, and the organizations also suffer the loss caused by the outdated data.
 
-ANYI network system can solve this problem, in this new mode the organizations do not have to store customers’ data, they can request the data from individual’s node when it is necessary.
->- When establishing a relationship, the organization requests the user for permission of accessing certain items of data.(without collecting the data immediately).
+ANYI network system can solve this problem by this way: The organizations stop storing customers’ data, they request the data from individual nodes if necessary.
+>- When establishing a relationship, the organization requests the individual for permission of accessing certain items of data.(without collecting the data at the moment).
 >- When some data changes, node owner just update the node.
 >- The organization request the latest data through ANYI network system when necessary.
-(Personal nodes serve as the source of data and become the benchmark)
+(Personal nodes serve as the unique source of personal basic data)
 
 Advantages:
->- When personal data changes, The only thing for a person need to do is just updating the personal node, no longer need to worry about telling the relating organizations the change.
->- we start to be able to manage the relationships, all are stored on our personal nodes. When a certain business services are no longer needed, just disable the permission, and the corresponding organization can not obtain the data any more.
+>- When personal data changes, The only thing for a person need to do is just updating his own node.
+>-  we start to be able to manage the relationships, all are stored on our personal nodes. we can also inform concerning organizations of the change easily by ANYI network if necessary.When a certain business services are no longer needed, just disable the permission, and the corresponding organization can not obtain the data any more.
 >- The organizations can reduce the period of holding customers’ information or avoid to keep it, low-risk or no risk on leaking customers’ information.
 >- The organizations can avoid the loss caused by invalid information.  
 
