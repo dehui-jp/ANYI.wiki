@@ -161,57 +161,56 @@ Advantages:
 >- When personal data changes, The only thing for a person need to do is just updating his own node.
 >-  we start to be able to manage the relationships, all are stored on our personal nodes. we can also inform concerning organizations of the change easily by ANYI network if necessary.When a certain business services are no longer needed, just disable the permission, and the corresponding organization can not obtain the data any more.
 >- The organizations can reduce the period of holding customers’ information or avoid to keep it, low-risk or no risk on leaking customers’ information.
->- The organizations can avoid the loss caused by invalid information.  
+>- The organizations can avoid the loss caused by outdated information.  
 
 ### 3.2.4 Rationalization of information assets
- We are used to more and more information services without physical entities: online music, e-books, online education, insurance, and so on. These services should be considered as our assets. However, we can not process information assets like physical assets, such as transferring ownership.
+ We are used to more and more information services: online music, e-books, online education, insurance, and so on. These services should be considered as our assets. However, we can not process information assets like we process physical assets yet, such as exchange of ownership.
 
-ANYI network system declares the ownership of the information assets through the node ID, and the transfer of the information assets can be realized through change of the owner ID.
+In ANYI network system, we can declare the ownership of the information assets through the node ID, and the exchage of the ownership can be realized through change of the owner ID.
 
-Let us take the Kingle e-book service as an example:  
+Let us take the online e-book as an example to explain how to realize it:  
 
->When Amazon delivers a book to Purchaser A, it uses A's public key to declare that the e-book belongs to A, and encrypts the e-book with A's public key. In this way, only A can decrypt the e-book.  
+>When the platform delivers a book to purchaser A, it uses A's public key to declare that the e-book belongs to A, and encrypts the e-book with A's public key. In this way, only A can decrypt the e-book.
 >    
->When A wants to give/sell the e-book to B, A requests Amazon to change the master to B. After Amazon verifies the ownership of A, uses B’s pulbic key to declare the owner of the e-book and re-encrypts the e-book with B's public key.  
+>When A wants to give/sell the e-book to B, A requests the platform to change the master to B. After the platform verifies the ownership of A, the platform uses B’s pulbic key to declare the owner of the e-book and re-encrypts the e-book with B's public key.  
 >
 >In this way, the e-book is effective for the new owner, meanwhile the use of the old owner of the e-book is closed.
 
-Similarly, physical assets can also be managed by this mode. Because there is no easy-to-copy feature, the transfer of physical assets is simpler. and furthermore, the manuals, quality guarantees, etc. of physical products can aslo exist in the form of electronic information in ANYI network system, and we can get rid of the management of mass materials of various products.
+Similarly, physical assets can also be managed by this mode. Because there is no easy-to-copy feature, the transfer of physical assets is simpler. and furthermore, the manuals, quality guarantees, etc. of physical products can aslo exist in form of electronic information in ANYI network system. So we can get rid of the management of mass appendant materials of various products.
 
 ## 3.3 The future of individual information management
 In addition to the above cases, there should be much more possibility in all aspects of society.
-In the current information age,the individuals are fragmented:
->- In the field of e-commerce, the shopping history are kept by the e-shops,  it is difficult for one person to view the shopping history of his own across the e-shops from a personal perspective.
->- In medical aspect, medical institutions have personal medical records, but we have no a good way to collect the healthy info across the medical institutions by ourselves.
->- In terms of social software, because of the existence of different social platforms, and individual preferences, restriction by the platforms came out. as the most important part, users can not manage their own social relationships easily accross the platforms.
+In current information age,the individuals are fragmented:
+>- In the field of e-commerce, the shopping history are kept on the e-shops side,  it is difficult for one person to view his all shopping history from a personal perspective.
+>- In medical aspect, medical institutions have personal medical records, but the individuals don't . We have no a easy way to collect our healthy info from the medical institutions.
+>- In the social network aspect, people have their preference on different social network platform. To keep necessary relationships, many people have to "seperate" themselves to use multi-social softwares.
 
-The personal node model of ANYI network system makes it possible to personally prioritize management: store the necessary information on the personal node when interacting with organizations, so that we can manage transaction information and points status across the organizations in the e-commerce aspect; We can collect and use our own health information; we can manage social relationships naturally without being restricted by any third-party platforms.
+The personal node model of ANYI network system ensures personal priority: Individuals collect all the informations in daily lives, so that we can manage all the transaction information and points status across the organizations in the e-commerce aspect; We can check and use our own health information; We can manage social relationships naturally without being restricted by any third-party platforms.
 
-Having an equivalence with the organizations in the information world makes it easy for people to manage themselves’ information. And based on this, we believe that we can carry out more rational changes in more fields.
-
+In the internet world,the equality with the organizations ensures that we get back our own rights for information. on this basis, I belive everyone will enjoy a better life.
 
 # 4. Centralization
 ## 4.1 Commercial decentralisation
-Individual users are not free to migrate data between different social platforms; they cannot freely transfer already purchased information resources (such as music and e-books); users are enduring the risks of personal information being abused and leaked; legitimate decision-making changes of commercial companies may affect ordinary users seriously(such as the termination of Yahoo Messenger)··· All kinds of restrictions and risks that are not conducive to users are the inevitable outcome of the commercial centralization model.
-These are the results of commercial interests first mode. Without comprehensive change across the scope of the organization, the status quo cannot be changed or even prevented from deteriorating.
+Individual users are not free to migrate data between different social platforms; they cannot freely sell/give out information resources (such as music and e-books) they purchased; users are enduring the risks of personal information being abused and leaked; legitimate decision-making changes of commercial companies may affect ordinary users seriously(such as the termination of Email service)···  
+These restrictions and risks on users are the inevitable outcome of the commercial centralization model. Without comprehensive change at the root, the status quo cannot be changed or even prevented from deteriorating.
 
-The GDPR (General Data Protection Regulations) issued by the EU gives the rules for business and organizations and rights for citizens, However, GDPR only restricts enterprises by punishment after bad things happened, there is no effective damage recovery measures.
+The GDPR (General Data Protection Regulations) issued by the EU declares the rules for business and organizations and rights for citizens, However, GDPR only restricts enterprises by punishment after bad things happened, there is no effective damage recovery measures.
 
-ANYI network system separates personal data from business organizations, so that individuals will be not influenced by the business organizations whatever happen on the business organization side.
+ANYI network system separates personal data from business platforms, individuals will not be so seriously influenced by the business organizations whatever happen on the business organization side.
 
 It also becomes simple that who is the owner of the data property and who should have control over the data.
 
 ## 4.2 Administrative Centralization
-As mentioned in 3.2.1, we need to judge if the items collected are reasonable. that means we need the corresponding legal protection;  The legitimate enforcement agency is also neended when the information asset is treated the same as properties; When a key is lost or stolen, we need a mechanism that can be relied upon to help us recover the control of our own nodes; ANYI network system also requires a real-name authentication mechanism to meet some certain needs.
+As mentioned in 3.2.1, we need to judge if the items collected are reasonable. that means we need the corresponding legal protection;  The legitimate enforcement agency is also neended when the information asset is treated the same as properties; When keys are lost or stolen, we need a mechanism to help recover the control of our own nodes; ANYI network system also requires a real-name authentication mechanism to meet some certain needs.
 
 In conclusion, we need legal lawmakers and law enforcers to protect and manage the world of information assets. This responsibility should only be taken by the governments. 
 # 5 Conclusion
 Limited by the development of hardware and technology,the user-Server mode(both the client-sever mode and the browser-server mode) of software applications is the best solution for a long period of time: commercial companies provide the resources that not everyone can afford, such as storage, computing, security and so on;  so almost everyone can enjoy the applications easily.
-However, this also has formed a situation that the users in the Internet world are fragmented, we can not go without the centering server platforms, individuals can not colloct and manage easily his own data across different servers. and anyone of us can be heavily influenced by the changes of the center platform, even the changes are legit. the problems we mentioned above are also happening in this center-platform mode. It is hard to say that we can continue to improve well in such situation.
+However, In both of the Client/Server and Browser/Server structures. The core existences are the servers. There is no independent existence of individuals in the internet. people are fragments arond the platforms, and anyone of us can be heavily influenced by the changes of the center platform, even the changes are legit.  Everyone can not collect all the personal data easily. It is impossible to build a real personal priority internet enviroment. It is hard to say that we can continue to improve well in such a situation.
 
 Currently, we have got all the necessary conditions of hardware and technology to go without center-platforms.
->- The popularity of mobile devices such as smartphones has enabled people to have independent storage, computing, management and network interaction capabilities.
->- P2P network technology makes it possible for individuals on the network to communicate without the third party.
+>- The popularity of smartphones has enabled people to have independent storage, computing, management and network interaction capabilities.
+>- P2P network technology makes it possible for individuals in the network to communicate without the third party.
 >- Asymmetric cryptography technology proves the security of information storage and transmission from theoretical and practical applications.
 
 ANYI network system hopes to establish a new network that people can enjoy the trustful,efficient and reasonable lives.
@@ -221,4 +220,4 @@ Authors:
     Dehui (dehui_jp@yahoo.co.jp)  
     Chuanshang (songjlx@gmail.com)
 
-July 23, 2018
+July 30, 2018
