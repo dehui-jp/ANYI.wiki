@@ -9,6 +9,6 @@ Summary of ANYI:
 >This is a real human being based social network. It can assist us to make our daily lives more convenient and efficient.
 
 How to contact with us:
-* issues
+* Create a issue on this repository.
 * dehui_jp@yahoo.co.jp
 
