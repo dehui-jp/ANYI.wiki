@@ -26,7 +26,7 @@ We are enjoying the excellent benefit and convenience of the rapid development o
 >
 >- People identify information based on their own judgment. The limitation of individuals’ judgment gives the fake news much space. Furthermore, the fake news on the internet influences more widely and endless.  
 >
->It is an important way for people to get information from real social environment in daily lives. Currently, the information on the internet is disordered, Most of times, people obtain useful information from social environment occasionly. People cannot utilize the resource information in their social environment with high efficiency. 
+>- It is an important way for people to get information from real social environment in daily lives. Currently, the information on the internet is disordered, Most of times, people obtain useful information from social environment occasionly. People cannot utilize the resource information in their social environment with high efficiency. 
 >
 >- Crisis of Trust. The Internet makes people's social scope wider but there is no corresponding credibility support system. People don’t  know the credibility of a new friend, so we are bearing the risks of being cheated or losing opportunities.  
 >
