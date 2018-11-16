@@ -1,62 +1,63 @@
-  
-work in process.
-======
 
 # Summary
-> ANYI network system is a decentralized social network composed by personal data units which managed by users themselves. The data unit represents the individual in ANYI network, the units and the connection among the units constitute the entire network.
+> ANYI network system is a decentralized social network composed by personal data units which is managed by users themselves. The data unit represents the individual of ANYI network, the units and the connections among them constitute the entire network.
 
-**General principle**: like physical objects, The owner should have full authority of the personal information, such as personal basic information, social relationships, and other data.    
+**General principle**: Like physical properties, An individual should have full authority of his/her personal information, including personal data, social relationships, and so on.
+  
 
-**Goal**: Improve the social network both online and offline by rebuilding the relationships among the individuals, based on personal information units.
+**Goal**: To improve the social network both online and offline by rebuilding the relationships among the individuals, based on personal information units.
 
 **Features**:
->- Individuals manage their personal information by themselves and contact with others directly without any centered server.
->- Ensure the security of data storage and transmission by way of using the asymmetric encryption technology.
+>- Individuals manage their personal information by themselves and contact with others directly without using
+any servers.
+>- Ensure the security of data storage and transmission by using the asymmetric encryption technology.
 >- Achieve efficient and reasonable info resource interaction based on personal information units. 
->- Realize the circulation of reputation, help to spot fake news, amplify the effectation of reputation in the real world.
->- Realize the circulation of information resource in the social network , to maximize the benefits of social resources. 
+>- Realize the circulation of reputation, help to spot fake news, amplify the effect of reputation in the real world. 
+>- Realize the circulation of information resource in the social network which to maximize the benefits of social resources.
 
-# 1. Current social troubles
-Benefit by the rapid development of the Internet and various technologies, we are enjoying the excellent convenience whether online or offline. But there still are many outdated processes and new problems which came with the reapid development.  
 
->- Personal information leakages occur frequently on various network platforms, It has already become a worldwide problem. Most people don't feel comfortable putting important information on social software,  and “Delete XX” movement also got mass support. The current social softwares only stay at the entertainment level, and it is difficult  for the social softwares to assist people's social life better without getting enough trust.  
->
->- Large amount of fake news and vague information on the Internet are seriously troubling us; and the bad information spread so fast that we can not protect ignorant people such as children from them.  
->
->- People identify information by relying on their own knowledge. The limitation of individuals’ judgment ability gives the fake news much space. and worse than offline, the fake news on the internet influences more widly and has a endless life cycle.  
->
->- The social environment is an important way for people to get information in daily lives. However, the information in the current social network is still in the original disordered state, and the way people obtain information has great contingency. People cannot generally and timely utilize the resource information in their social environment.  
->
->- Crisis of Confidence. The Internet makes people's social scope wider, but there is no corresponding credibility support system. People cannot know the credibility of a new friend and bear the risks of both being cheated and losing opportunities.  
->
->- It is common to use personal sensitive information (such as name,address, phone number, email…) as keyword to build the the relationships with different institutions in our lives. Our sensitive information are spreading widely by the diversification in today’s life. Correspondingly, the risk of personal information leakage is high. Further more, the institutions have to cost on keeping these data safely and people can not manage the relationships themselves easily.  
->
->- Nowadays, It is normal to submit personal information by filling in the application forms online or offline. Everyone suffers the process of filling in the forms and waiting in long lines for the clerks to check. It will be worse when some mistake happens.This inefficient way is wasting so much time again and again.  
->
->- Currently, the customers’ data is stored and managed centralized in most of the business models. individuals exist around various platforms as “fragments” . which makes personal social information is heavily dependent on the rules and life cycle of commercial platforms. Personal autonomy in current information age is rarely noticed.
+# 1. Current troubles in social lives
+We are enjoying the excellent benefit and convenience of the rapid development of the Internet and various technologies both online and offline. However there are still many outdated processes and new problems which are followed by the rapid changes.
+ 
 
-To solve these above, we propose this ANY network system as a solution.
+>- Data breaches occur frequently on various network platforms, It has already become a worldwide problem. Most people don't think it is safe to save and manage important information on social softwares,  And “Delete XX” movement also got massive support. Current social softwares only stay at the entertainment level and it is difficult for the social softwares to assist people's social lives better without getting enough trust.
+>
+>- Large amount of fake news and vague information on the Internet are seriously bothering us. The bad information spread so fast that we can not protect innocent people such as children from them.  
+>
+>- People identify information based on their own judgment. The limitation of individuals’ judgment gives the fake news much space. Furthermore, the fake news on the internet influences more widely and endless.  
+>
+>It is an important way for people to get information from real social environment in daily lives. Currently, the information on the internet is disordered, Most of times, people obtain useful information from social environment occasionly. People cannot utilize the resource information in their social environment with high efficiency. 
+>
+>- Crisis of Trust. The Internet makes people's social scope wider but there is no corresponding credibility support system. People don’t  know the credibility of a new friend, so we are bearing the risks of being cheated or losing opportunities.  
+>
+>- It is common to use personal sensitive information (such as name,address, phone number, email…) as keyword to build the the relationships with different institutions. Our sensitive information is spreading widely due to the diversification nowadays.The risk of personal information leakage is high. Correspondingly, the institutions also have to cost on keeping these data safely. Moreover people can not manage the relationships easily.  
+>
+>-Nowadays, Filling out the application forms online or offline is normal to submit personal information. Everyone suffers the process of filling out the forms and waiting in long queues for the clerks to check. It will be worst if some mistakes happen. This incompetent way is wasting so much time again and again. 
+>
+>-  In most business models, the customers’ data are stored and managed centralized. that makes individuals exist around various platforms like “fragments”. Personal social information is heavily dependent on the commercial platforms, influenced by the the rules and life cycle of them. Individual autonomy in current information age is rarely noticed.
+
+To solve these above mentioned issues, We strongly believe that the ANYI network system is the best solution.
 # 2. Introduction
 Personal information unit is the basic element of ANYI network system. (hereinafter collectively referred to as 'node') The nodes are interconnected by peer-to-peer network technology (P2P) to form ANYI social network.
->The node is composed by two parts: data and software (processing of data). To ensure data security, the software part should be subdivided into two layers: intermediate layer and application layer.  
+> The node is composed of two parts: data and software (processing of data). In order to secure the data, the software part should be subdivided into two layers: intermediate layer and application layer.  
 >
->The asymmetric cryptography technology is used to ensure the security of data storage and transmission, and the public key is used as the unique ID for the node in ANYI network.  
+> The asymmetric cryptography technology is used to ensure the security of data storage and transmission, and the public key is used as the unique ID for the node in ANYI network.  
 >
->The peer-to-peer network technology is used to realize direct communication among nodes by unified interaction rules, center server is no more needed.  
+> The peer-to-peer network technology is used to realize direct communication among nodes by unified interaction rules, and center server is not needed anymore.  
 >
->Individuals manage their own personal information autonomously, and ANYI community customizes and maintains the interaction rules. The software that obeys the rules can be freely provided by any software vendor. no one can access or use any data without node owner’s permission.
+> Individuals manage their own personal information autonomously; ANYI community customizes and maintains the interaction rules. The software that obeys the rules can be freely provided by any software vendor. No one can access or use any data without node owner’s permission.
 ## 2.1 Data
-Personal data is only controlled by the node owner.  
-Data is independent of the application and users can freely choose applicaions to manage the data.
+Personal data are only controlled by the node owner.  
+Data are independent of the application and users can freely choose applicaions to manage the data.
 
->The data is divided into personal information (personal basic information,  resource information, social information, access control, etc.) and ANYI network system setting information. Personal information is stored encrypted, the items is stored in a key-value form and the item-keys are uniformed defined. The owner can store any information on the node, include the information got from ANYI network.  
+> The data are divided into personal information (personal basic information,  resource information, social information, access control, etc.) and ANYI network system setting information. Personal information is stored encrypted, the items is stored in a key-value form and the item-keys are uniformed defined. The owner can store any information on the node, including the information from outside.  
 >
->ANYI node uses asymmetric crytography technology to manage data. The most important thing is we use the public key as infividual's ID in ANYI network. the ID will be used when build a new relationship, send/receive messages with other nodes, and manage the access control. Moreover, multiple IDs can be derived by from the origanal ID, to satisy the anonymity requirements fo certain scenarios.
+> ANYI node uses asymmetric cryptography technology to secure data. We also use the public key of the asymmetric cryptography as infividual's ID at ANYI network. The ID will be used when building new relationships, sending/receiving messages with other nodes, and manage the access control. Moreover, multiple IDs can be derived from the original ID, to satisfy the anonymity requirements fo certain scenarios.
     
 ## 2.2 Intermediate layer
 The intermediate layer is responsible for data processing, network interface and application software layer interfaces.  
 
-In the aspect of data, the intermediate layer realizes encryption/decryption of data and accesses data by using item-keys; in the aspect of interaction with the network, the common interaction interface of ANYI network should be realized; in the user interface aspect, the intermediate layer encapsulates data and keys to provide basic functional interfaces to the application layer.  
+In the aspect of data, the intermediate layer realizes encryption/decryption of data and accesses data by using item-keys; In the aspect of interaction with the network, the common interaction interface of ANYI network should be realized; In the user interface aspect, the intermediate layer encapsulates data and keys to provide basic functional interfaces to the application layer.  
     
 ## 2.3 Application Layer
 The application layer uses the interface provided by the intermediate layer to perform data processing and network interaction, and provides a user-friendly operation interface.  
