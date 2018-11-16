@@ -14,5 +14,5 @@
 [ホワイトペーパー](https://github.com/dehui-jp/ANYI/blob/master/Docs/ANYI_white_paper_jp.pdf)
 
 **連絡方法:**
-* Githubイシューを登録する。
+* Githubリポジトリにイシューを登録する。
 * dehui_jp@yahoo.co.jp
