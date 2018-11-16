@@ -8,7 +8,7 @@
 - Safety:Rational personal data design & Asymmetric encryption technology.
 - Flexibility:Endless possibilities based on human-network.
 
-**Detail:**[White paper](https://github.com/dehui-jp/ANYI/blob/master/Docs/ANYI_white_paper_en.pdf)
+**Detail:** [White paper](https://github.com/dehui-jp/ANYI/blob/master/Docs/ANYI_white_paper_en.pdf)
 
 **How to contact with us:**
 * Create a issue on this repository.
