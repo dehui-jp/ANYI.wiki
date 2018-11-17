@@ -4,6 +4,6 @@ White Paper:
 * [English](https://github.com/dehui-jp/ANYI/wiki/ANYI:-A-decentralized-social-network-system-constituted-by-personal-information-units)
 
 ----
-[About Us](https://github.com/dehui-jp/ANYI/wiki/aboutus_en)
+[About Us](https://github.com/dehui-jp/ANYI/wiki/aboutus_en)  
 [关于ANYI]（https://github.com/dehui-jp/ANYI/wiki/aboutus_cn）
 [概要](https://github.com/dehui-jp/ANYI/wiki/aboutus_jp)
