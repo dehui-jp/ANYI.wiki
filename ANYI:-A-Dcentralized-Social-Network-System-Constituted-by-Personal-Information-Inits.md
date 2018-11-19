@@ -16,7 +16,7 @@ any servers.
 >- Realize the circulation of information resource in the social network which to maximize the benefits of social resources.
 
 
-# 1. Current troubles in social lives
+# 1. Current Troubles in Social Lives
 We are enjoying the excellent benefit and convenience of the rapid development of the Internet and various technologies both online and offline. However there are still many outdated processes and new problems which are followed by the rapid changes.
  
 
@@ -77,7 +77,7 @@ Information exchange rules between personal nodes:
 >- Synchronizes the updates in the network automatically.
 >- Responds query requests: Checks the permission and returns the result automatically.  
 
-# 3. Application scenarios of ANYI network system
+# 3. Application Scenarios of ANYI Network System
 ## 3.1 Social network +
 ANYI network system implements social functions by obeying the common interaction rules in the real world. User ID (The public key of the asymmetric cryptography) serves as the core part for the functions. 
 ### 3.1.1 Establishing Relationships and Sending Messages
