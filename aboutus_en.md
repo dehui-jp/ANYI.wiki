@@ -14,5 +14,7 @@
 * Create a issue on this repository.
 * dehui_jp@yahoo.co.jp
 
+----
+The appropriate business model has not been found yet, and the members are also short.  
 We are sincerely looking for any support!
 
