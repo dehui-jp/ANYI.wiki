@@ -2,6 +2,8 @@
 **Center-platform Applications bring us so many problems.**
 **ANYI is a new proposal to change from the root and bring much more possibilities for the future.**
 
+![image](https://github.com/dehui-jp/ANYI/blob/master/resource/AimofANYI.png)
+
 **Main Features:**
 - No unnecessary rules:No business platforms to store/manage personal social data.
 - Individual First:ANYI social network is just a personal assistant tool.
