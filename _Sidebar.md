@@ -5,8 +5,8 @@ White Paper:
 
 
 ----
-[About Us](https://github.com/dehui-jp/ANYI/wiki/aboutus_en)  
+[Introduction](https://github.com/dehui-jp/ANYI/wiki/aboutus_en)  
 
-[关于ANYI](https://github.com/dehui-jp/ANYI/wiki/aboutus_cn)  
+[简介](https://github.com/dehui-jp/ANYI/wiki/aboutus_cn)  
 
 [概要](https://github.com/dehui-jp/ANYI/wiki/aboutus_jp)
