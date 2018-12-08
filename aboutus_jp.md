@@ -12,7 +12,7 @@
 
 
 **詳細：**
-[ホワイトペーパー](https://github.com/dehui-jp/ANYI/blob/master/Docs/ANYI_white_paper_jp.pdf)
+[ホワイトペーパー](https://github.com/dehui-jp/ANYI/wiki/ANYI:-%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%82%92%E8%87%AA%E4%B8%BB%E7%AE%A1%E7%90%86%E3%81%97%E3%81%9F%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF)
 
 **連絡方法:**
 * Githubリポジトリにイシューを登録する。
