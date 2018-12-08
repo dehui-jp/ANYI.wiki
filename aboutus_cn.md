@@ -10,7 +10,7 @@
 - 未来扩展性：基于合理的数据所有和管理模式下，互联网商业模式将会发生巨变。
 
 **详细：**
-[白皮书](https://github.com/dehui-jp/ANYI/blob/master/Docs/ANYI_white_paper_cn.pdf)
+[白皮书](https://github.com/dehui-jp/ANYI/wiki/ANYI:-%E4%B8%80%E4%B8%AA%E4%BB%A5%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E5%8D%95%E5%85%83%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F)
 
 **連絡方法:**
 * 向本工程的课题列表登录。
