@@ -1,4 +1,5 @@
-![image](https://github.com/dehui-jp/ANYI/blob/master/resource/AimofANYI.png)
+![](https://github.com/dehui-jp/ANYI/blob/master/resource/introduceMaterial_1.png)
+![](https://github.com/dehui-jp/ANYI/blob/master/resource/introduceMaterial_2.png)
 ----
 [Introduction](https://github.com/dehui-jp/ANYI/wiki/aboutus_en)　[概要(日本語)](https://github.com/dehui-jp/ANYI/wiki/aboutus_jp) 　[简介(简体中文)](https://github.com/dehui-jp/ANYI/wiki/aboutus_cn)  
 
